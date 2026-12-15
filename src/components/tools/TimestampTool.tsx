@@ -159,6 +159,14 @@ export default function TimestampTool() {
                 </div>
               </ClickToCopy>
             )}
+            {dateResultMs && (
+              <ClickToCopy text={formatLocal(new Date(Number(dateResultMs)))} className="flex items-center gap-2 px-3 py-2.5 rounded-lg bg-muted/40 hover:bg-muted/60">
+                <div className="flex-1 min-w-0">
+                  <p className="text-[12px] text-muted-foreground mb-0.5">本地时间</p>
+                  <p className="text-[14px] font-mono truncate">{formatLocal(new Date(Number(dateResultMs)))}</p>
+                </div>
+              </ClickToCopy>
+            )}
           </div>
         )}
       </div>
